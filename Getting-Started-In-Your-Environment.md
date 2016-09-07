@@ -14,6 +14,7 @@ This is a quick guide on how to get up and running in your environment, using yo
 
 # Compile the Script
 Since you have made some changes, you need to compile the script
+
 1. Open up a PowerShell window
 2. Change to the folder where you have downloaded the script files
 3. Execute **.\compile.ps1 -Settings ABCXYZ.ini**
