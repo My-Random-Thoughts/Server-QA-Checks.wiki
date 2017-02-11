@@ -1,4 +1,5 @@
-These checks are for Microsoft Hyper-V host servers.  For Hyper-V guest servers, see the [[Virtual-HYV|Virtual-HYV]] section.
+These checks are for Microsoft Hyper-V host servers.  
+For Hyper-V guest servers, see the [[Virtual-HYV|Virtual-HYV]] section.
 
 - [[hvh-01-server-core|hvh01]]
 - [[hvh-02-on-other-server-roles|hvh02]]
