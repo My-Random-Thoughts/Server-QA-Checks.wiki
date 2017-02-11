@@ -1,5 +1,5 @@
 # acc-01-local-users
-Check all local groups and ensure no additional groups exist. If there is a specific application requirement for local groups then these need to be documented with a designated team specified as the owner.  If you use specific role groups, make sure they are excluded in the settings file.
+Check all local users to ensure that no non-standard accounts exist.  Unless the server is not in a domain, there should be no additional user accounts.  Example standard accounts include "ASPNET", "__VMware"
 
 ***
 ### Input Values
