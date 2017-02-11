@@ -1,0 +1,20 @@
+These checks are all system related
+
+- [[sys-01-pending-reboot|sys01]]
+- [[sys-02-windows-license|sys02]]
+- [[sys-03-services-not-started|sys03]]
+- [[sys-04-services-not-stopped|sys04]]
+- [[sys-05-system-event-log|sys05]]
+- [[sys-06-application-event-log|sys06]]
+- [[sys-07-devices-status|sys07]]
+- *sys-08 does not exist*
+- [[sys-09-scheduled-tasks|sys08]]
+- [[sys-10-print-spooler|sys09]]
+- [[sys-11-autorun-disabled|sys10]]
+- [[sys-12-snmp-configuration|sys11]]
+- [[sys-13-domain-member|sys12]]
+- [[sys-14-power-plan|sys13]]
+- [[sys-15-hibernation|sys15]]
+- [[sys-16-remote-desktop|sys16]]
+- [[sys-17-terminal-services-licenced|sys17]]
+- [[sys-18-check-current-ou|sys18]]
