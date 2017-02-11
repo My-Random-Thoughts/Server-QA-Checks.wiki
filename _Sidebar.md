@@ -1,7 +1,7 @@
 #### [[Getting Started|Getting-Started-In-Your-Environment]]
 #### [[GUI Configuration|]]
 
-#### Check Sections
+#### Checks
 - [[Accounts|]]
 - [[Compliance|]]
 - [[Drives|]]
