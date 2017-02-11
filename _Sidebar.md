@@ -1,7 +1,7 @@
-### [Getting Started](#)
-### [GUI Configuration](#)
+#### [Getting Started](#)
+#### [GUI Configuration](#)
 
-### Check Sections
+#### Check Sections
 - [Accounts](#)
 - [Compliance](#)
 - [Drives](#)
