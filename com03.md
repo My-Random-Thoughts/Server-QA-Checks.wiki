@@ -12,7 +12,7 @@ Check relevant SCCM agent is installed, and that the correct port is open to the
 - **WARNING**
 - **FAIL**  
   SCCM agent not found, install required  
-  SCCM agent found, Agent not configured with port and/or servername
+  SCCM agent found, Agent not configured with port and/or servername  
   SCCM agent found, Port {port} not open to {server}
 - **MANUAL**
 - **NA**
