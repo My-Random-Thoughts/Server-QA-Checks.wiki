@@ -7,7 +7,7 @@ These checks are all system related
 - [[sys-05-system-event-log|sys05]]
 - [[sys-06-application-event-log|sys06]]
 - [[sys-07-devices-status|sys07]]
-- *sys-08 does not exist*
+- sys-08- (*does not currently exist*)
 - [[sys-09-scheduled-tasks|sys08]]
 - [[sys-10-print-spooler|sys09]]
 - [[sys-11-autorun-disabled|sys10]]
