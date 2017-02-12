@@ -1,5 +1,5 @@
 #### [[Getting Started|Getting-Started-In-Your-Environment]]
-#### [[GUI Configuration|]]
+#### [[QA Settings Configuration Tool|]]
 
 #### Checks
 - [[Accounts|]]
