@@ -7,5 +7,5 @@ These checks are for VMware ESX(i) Guest servers.
 - [[vmw-05-scsi-drive-count|vmw05]]
 - [[vmw-06-total-vm-size|vmw06]]
 - [[vmw-07-cd-dvd-floppy-mounted|vmw07]]
-- [[vmw-08-check-vosot-registry|vmw08]] (experimental)
-- [[vmw-09-check-vosot-services-tasks|vmw09]] (experimental)
+- [[vmw-08-check-vosot-registry|vmw08]] (*experimental*)
+- [[vmw-09-check-vosot-services-tasks|vmw09]] (*experimental*)
