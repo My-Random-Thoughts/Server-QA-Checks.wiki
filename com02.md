@@ -1,5 +1,5 @@
 # com-02-scom-monitoring-installed
-Check relevant monitoring tool agent is installed and that the correct port is open to the management server.  This check will also grab the server and port that the agent talks to from the registry and will try to contact it.
+Check relevant monitoring tool agent is installed and that the correct port is open to the management server.
 
 ***
 ### Input Values
