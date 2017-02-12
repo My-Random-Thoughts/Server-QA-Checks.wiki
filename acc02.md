@@ -5,6 +5,7 @@ Checks to see if the local default accounts have been renamed.  The "Administrat
 ### Input Values
 - **InvalidAdminNames** - List of names that the accounts should not be renamed to
 
+#### Example
   `InvalidAdminNames = ('admin', 'guest1', '...')`
 
 ***
