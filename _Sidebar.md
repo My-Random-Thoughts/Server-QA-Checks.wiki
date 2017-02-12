@@ -1,8 +1,9 @@
-###  [[Home|]]  
-#### [[Getting Started|Getting-Started-In-Your-Environment]]  
-#### [[GUI Configuration Tool|QA Settings Configuration Tool]]  
+#### Helpful Links
+- **[[Home|]]**  
+- [[Getting Started|Getting-Started-In-Your-Environment]]  
+- [[GUI Configuration Tool|QA Settings Configuration Tool]]
 
-#### Checks  
+#### Check Sections 
 - [[Accounts|]]
 - [[Compliance|]]
 - [[Drives|]]
