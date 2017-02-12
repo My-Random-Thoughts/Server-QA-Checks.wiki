@@ -5,6 +5,7 @@ Check the local administrators group to ensure no non-standard accounts exist.  
 ### Input Values
 - **IgnoreTheseUsers** - List of known user accounts to ignore
 
+#### Example
   `IgnoreTheseUsers = ('adgroup1', 'adgroup2', '...')`
 
 ***
