@@ -5,6 +5,7 @@ Check all local groups and ensure no additional groups exist. If there is a spec
 ### Input Values
 - **IgnoreTheseUsers** - List of known group names to ignore
 
+#### Example
   `IgnoreTheseUsers = ('user1', 'user2', '...')`
 
 ***
