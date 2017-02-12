@@ -5,6 +5,7 @@ Check all local users to ensure that no non-standard accounts exist.  Unless the
 ### Input Values
 - **IgnoreTheseUsers** - List of known user accounts to ignore
 
+#### Example
   `IgnoreTheseUsers = ('user1', 'user2', '...')`
 
 ***
