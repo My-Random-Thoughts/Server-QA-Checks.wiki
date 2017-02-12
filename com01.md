@@ -7,9 +7,10 @@ Check McAfee anti virus is installed and updating automatically.  Also checks th
 - **ProductVersion** - The minimum version of agent to allow
 - **MaximumDATAgeAllowed** - The maximum age of the DAT files to allow (default: 7)
 
-  `ProductName = 'McAfee VirusScan Enterprise'`  
-  `ProductVersion = '8.8`  
-  `MaximumDATAgeAllowed = '7'`
+#### Example
+`ProductName = 'McAfee VirusScan Enterprise'`  
+`ProductVersion = '8.8`  
+`MaximumDATAgeAllowed = '7'`
 
 ***
 ### Result And Messages
