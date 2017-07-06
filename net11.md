@@ -3,15 +3,15 @@ Checks that all DNS servers are configured, and if required, in the right order.
 
 ***
 ### Input Values
-- **DNSServers** - List of DNS IP addresses that you want to check|IPv4
-- **OrderSpecific** - "True|False"
-- **AllMustExist** - "True|False"
+- **DNSServers** - List of DNS IP addresses that you want to check|IPv4  
+- **OrderSpecific** - "True|False"  
+- **AllMustExist** - "True|False"  
 
 
 #### Example
-`DNSServers = List of DNS IP addresses that you want to check|IPv4`  
-`OrderSpecific = "True|False"`  
-`AllMustExist = "True|False"`  
+  `DNSServers = ('')`  
+  `OrderSpecific = 'True'`  
+  `AllMustExist = 'True'`  
 
 
 ### Input Descriptions
