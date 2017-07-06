@@ -3,11 +3,11 @@ Checks all services to ensure no user accounts are assigned.  If specific applic
 
 ***
 ### Input Values
-- **IgnoreTheseUsers** - List of known user or groups accounts to ignore
+- **IgnoreTheseUsers** - List of known user or groups accounts to ignore  
 
 
 #### Example
-`IgnoreTheseUsers = List of known user or groups accounts to ignore` 
+- **IgnoreTheseUsers** = ('NT AUTHORITY\\NetworkService', 'NT AUTHORITY\\LocalService', 'LocalSystem')  
 
 
 ### Input Descriptions
