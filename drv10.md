@@ -6,7 +6,7 @@ Check to see if any floppy or CD/DVD images are attached to the server
 - **None**
 
 #### Example
-   `None`
+- **None**
 
 ### Input Descriptions
 - None
