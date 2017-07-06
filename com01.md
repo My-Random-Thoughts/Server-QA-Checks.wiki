@@ -1,29 +1,39 @@
-# com-01-mcafee-antivirus-installed
-Check McAfee anti virus is installed and updating automatically.  Also checks that virus definitions are up to date.
+# c-com-01-mcafee-antivirus-installed (Enabled)
+Check that McAfee anti-virus is installed and virus definitions are up to date.
 
 ***
 ### Input Values
-- **ProductName** - Specific product name to search for
-- **ProductVersion** - The minimum version of agent to allow
-- **MaximumDATAgeAllowed** - The maximum age of the DAT files to allow (default: 7)
+- **MaximumDATAgeAllowed** - Maximum number of days that DATs are allowed to be out of date|Integer
+- **ProductName** - Full name of the McAfee product
+- **ProductVersion** - Current version of the product that you are using|Decimal
+
 
 #### Example
-`ProductName = 'McAfee VirusScan Enterprise'`  
-`ProductVersion = '8.8`  
-`MaximumDATAgeAllowed = '7'`
+`MaximumDATAgeAllowed = Maximum number of days that DATs are allowed to be out of date|Integer` 
+`ProductName = Full name of the McAfee product` 
+`ProductVersion = Current version of the product that you are using|Decimal` 
+
+
+### Input Descriptions
+- None
 
 ***
 ### Result And Messages
 - **PASS**  
   McAfee product found, DATs are OK
-- **WARNING**
+- **WARNING**  
+  
 - **FAIL**  
-  McAfee product not found, install required  
-  DATs are not up-to-date  
-  No DAT version found
-- **MANUAL**
-- **NA**
+  McAfee product not found, install required DATs are not up-to-date No DAT version found
+- **MANUAL**  
+  
+- **NA**  
+  
 
 ***
 ### Applies To
 - All Servers
+
+***
+### Required Functions
+- Check-Software
