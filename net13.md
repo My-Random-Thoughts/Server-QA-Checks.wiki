@@ -3,17 +3,17 @@ Check the WINS NetBIOS Settings for each enabled network adapter
 
 ***
 ### Input Values
-- **RequriedSetting** - "0|1|2"
+- **RequriedSetting** - "0|1|2"  
 
 
 #### Example
-`RequriedSetting = "0|1|2"` 
+  `RequriedSetting = 2`  
 
 
 ### Input Descriptions
-- **0** : Default (Use NetBIOS setting from DHCP server)
-- **1** : Enabled NetBIOS over TCP/IP
-- **2** : Disabled NetBIOS over TCP/IP
+- **0** : Default (Use NetBIOS setting from DHCP server)  
+- **1** : Enabled NetBIOS over TCP/IP  
+- **2** : Disabled NetBIOS over TCP/IP  
 
 
 ***
