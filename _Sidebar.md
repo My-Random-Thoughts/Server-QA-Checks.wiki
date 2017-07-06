@@ -2,7 +2,7 @@
 - **[[Home|]]**  
 - [[Getting Started|Getting-Started-In-Your-Environment]]  
 - [[GUI Configuration Tool|QA Settings Configuration Tool]]
-* [[Restore Settings File|]]
+- [[Restore Settings File|]]
 
 #### Check Sections 
 - [[Accounts|]]
