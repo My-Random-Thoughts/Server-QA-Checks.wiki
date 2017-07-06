@@ -6,7 +6,7 @@ Check sentinel monitoring agent is installed, and that the correct port is open 
 - **None**
 
 #### Example
-   `None`
+- **None**
 
 ### Input Descriptions
 - None
