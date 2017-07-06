@@ -3,11 +3,11 @@ Check the local administrators group to ensure no non-standard accounts exist.  
 
 ***
 ### Input Values
-- **IgnoreTheseUsers** - List of know user or groups accounts to ignore
+- **IgnoreTheseUsers** - List of know user or groups accounts to ignore  
 
 
 #### Example
-`IgnoreTheseUsers = List of know user or groups accounts to ignore` 
+- **IgnoreTheseUsers** = ('Domain Admins', 'Enterprise Admins')  
 
 
 ### Input Descriptions
