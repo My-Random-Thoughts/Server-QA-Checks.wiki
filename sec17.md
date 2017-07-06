@@ -6,7 +6,7 @@ Ensure SMBv1 is disabled.
 - **None**
 
 #### Example
-   `None`
+- **None**
 
 ### Input Descriptions
 - None
