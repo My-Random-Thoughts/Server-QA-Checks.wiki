@@ -6,7 +6,7 @@ Check all VMs are running from a non-system drive.
 - **None**
 
 #### Example
-   `None`
+- **None**
 
 ### Input Descriptions
 - None
