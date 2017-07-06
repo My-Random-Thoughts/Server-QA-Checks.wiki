@@ -6,7 +6,7 @@ Check there are no unused Network interfaces on the server.  We define "not in u
 - **None**
 
 #### Example
-   `None`
+- **None**
 
 ### Input Descriptions
 - None
