@@ -12,5 +12,4 @@
 - [[Regional|]]
 - [[Security|]]
 - [[System|]]
-- [[Virtual-HYV|]]
-- [[Virtual-VMW|]]
+- [[Virtual|]]
