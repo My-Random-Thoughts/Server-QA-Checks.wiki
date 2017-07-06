@@ -6,7 +6,7 @@ Check that the server time is correct.  If a valid source is used, the time is a
 - **None**
 
 #### Example
-   `None`
+- **None**
 
 ### Input Descriptions
 - None
