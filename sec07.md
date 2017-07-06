@@ -6,7 +6,7 @@ Ensure the system is set to reject attempts to enumerate shares in the SAM by an
 - **None**
 
 #### Example
-   `None`
+- **None**
 
 ### Input Descriptions
 - None
