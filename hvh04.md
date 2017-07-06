@@ -6,7 +6,7 @@ Check the version of the Integration Services installed on all VMs
 - **None**
 
 #### Example
-   `None`
+- **None**
 
 ### Input Descriptions
 - None
