@@ -6,7 +6,7 @@ Check that all Windows 2012+ VMs are built as generation 2 VMs
 - **None**
 
 #### Example
-   `None`
+- **None**
 
 ### Input Descriptions
 - None
