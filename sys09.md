@@ -3,11 +3,11 @@ Check to see if any non standard scheduled tasks exist on  the server (Any appli
 
 ***
 ### Input Values
-- **IgnoreTheseScheduledTasks** - List of scheduled tasks that can be ignored
+- **IgnoreTheseScheduledTasks** - List of scheduled tasks that can be ignored  
 
 
 #### Example
-`IgnoreTheseScheduledTasks = List of scheduled tasks that can be ignored` 
+  `IgnoreTheseScheduledTasks = ('SQM data sender', 'SystemSoundsService', 'StartComponentCleanup', 'Automatic-Workplace-Join', 'ReplaceOMCert', 'Optimize Start Menu Cache Files')`  
 
 
 ### Input Descriptions
