@@ -3,13 +3,13 @@ Ensure all drives have a minimum amount of free space.  Measured as a percentage
 
 ***
 ### Input Values
-- **IgnoreTheseDrives** - List of drive letters to ignore
-- **MinimumDrivePercentFree** - Minimum free space available on each drive as a percentage|Integer
+- **IgnoreTheseDrives** - List of drive letters to ignore  
+- **MinimumDrivePercentFree** - Minimum free space available on each drive as a percentage|Integer  
 
 
 #### Example
-`IgnoreTheseDrives = List of drive letters to ignore`  
-`MinimumDrivePercentFree = Minimum free space available on each drive as a percentage|Integer`  
+  `IgnoreTheseDrives = ('A', 'B')`  
+  `MinimumDrivePercentFree = '17'`  
 
 
 ### Input Descriptions
