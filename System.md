@@ -7,7 +7,7 @@ These checks are all system related
 - [[sys-05-system-event-log|sys05]]
 - [[sys-06-application-event-log|sys06]]
 - [[sys-07-devices-status|sys07]]
-- sys-08- (*does not currently exist*)
+- [[sys-08-custom-event-log|sys08]]
 - [[sys-09-scheduled-tasks|sys09]]
 - [[sys-10-print-spooler|sys10]]
 - [[sys-11-autorun-disabled|sys11]]
@@ -18,3 +18,7 @@ These checks are all system related
 - [[sys-16-remote-desktop|sys16]]
 - [[sys-17-terminal-services-licenced|sys17]]
 - [[sys-18-check-current-ou|sys18]]
+- [[sys-19-hp-smh-version|sys19]]
+- [[sys-20-dell-oma-version|sys20]]
+- [[sys-21-gold-image|sys21]]
+- [[sys-22-all-ram-visible|sys22]]
