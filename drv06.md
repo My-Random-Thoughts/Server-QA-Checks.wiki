@@ -3,11 +3,11 @@ Where SAN storage is used, ensure multipathing software is installed and Dual Pa
 
 ***
 ### Input Values
-- **ProductNames** - List of software to check if installed
+- **ProductNames** - List of software to check if installed  
 
 
 #### Example
-`ProductNames = List of software to check if installed` 
+  `ProductNames = ('HDLM GUI', 'SANsurfer', 'Emulex FC')`  
 
 
 ### Input Descriptions
