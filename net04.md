@@ -3,13 +3,13 @@ Check binding order is set correctly for "Production" as the primary network ada
 
 ***
 ### Input Values
-- **ManagementAdapterNames** - List of names or partial names of Management network adapters
-- **ProductionAdapterNames** - List of names or partial names of Production network adapters
+- **ManagementAdapterNames** - List of names or partial names of Management network adapters  
+- **ProductionAdapterNames** - List of names or partial names of Production network adapters  
 
 
 #### Example
-`ManagementAdapterNames = List of names or partial names of Management network adapters`  
-`ProductionAdapterNames = List of names or partial names of Production network adapters` 
+  `ManagementAdapterNames = ('Management', 'MGMT', 'MGT')`  
+  `ProductionAdapterNames = ('Production', 'PROD', 'PRD')`  
 
 
 ### Input Descriptions
