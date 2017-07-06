@@ -7,7 +7,7 @@ Check the local administrators group to ensure no non-standard accounts exist.  
 
 
 #### Example
-- **IgnoreTheseUsers** = ('Domain Admins', 'Enterprise Admins')  
+  `IgnoreTheseUsers = ('Domain Admins', 'Enterprise Admins')`  
 
 
 ### Input Descriptions
