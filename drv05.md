@@ -1,12 +1,17 @@
-# drv-05-shared-folders
-Check Shared Folders to ensure no additional shares are present.  Shared folders should be documented with a designated team specified as the owner.  Admin shares are automatically excluded.
+# c-drv-05-shared-folders (Enabled)
+Check shared folders to ensure no additional shares are present.  Shared folders should be documented with a designated team specified as the owner.
 
 ***
 ### Input Values
-- **IgnoreTheseShares** - List of know shares that can be ignored
+- **IgnoreTheseShares** - List of share names that can be ignored
+
 
 #### Example
-  `IgnoreTheseShares = ('NetLogon', 'SysVol', '...')`
+`IgnoreTheseShares = List of share names that can be ignored` 
+
+
+### Input Descriptions
+- None
 
 ***
 ### Result And Messages
@@ -14,10 +19,17 @@ Check Shared Folders to ensure no additional shares are present.  Shared folders
   No additional shares found
 - **WARNING**  
   Shared folders found, check against documentation
-- **FAIL**
-- **MANUAL**
-- **NA**
+- **FAIL**  
+  
+- **MANUAL**  
+  
+- **NA**  
+  
 
 ***
 ### Applies To
 - All Servers
+
+***
+### Required Functions
+- None
