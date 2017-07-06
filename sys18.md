@@ -3,11 +3,11 @@ Check that the current server OU path is not in the default location(s).  The li
 
 ***
 ### Input Values
-- **NoInTheseOUs** - List of full  
+- **NoInTheseOUs** - List of full-path OU names that the servers should not be located in.  
 
 
 #### Example
-  `NoInTheseOUs = ('cn`  
+  `NoInTheseOUs = ('cn=Computers', 'ou=Quarantine')`  
 
 
 ### Input Descriptions
