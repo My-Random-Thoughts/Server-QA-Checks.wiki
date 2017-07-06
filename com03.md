@@ -1,22 +1,33 @@
-# com-03-sccm-installed
-Check relevant SCCM agent is installed, and that the correct port is open to the management server.  This check makes sure that the process CCMEXEC.EXE is running.
+# c-com-03-sccm-installed (Enabled)
+Check relevant SCCM agent process is running, and that the correct port is open to the management server.
 
 ***
 ### Input Values
+- **None**
+
+#### Example
+   `None`
+
+### Input Descriptions
 - None
 
 ***
 ### Result And Messages
 - **PASS**  
-  SCCM agent found, Port {port} open to {server}
-- **WARNING**
+  SCCM agent found, port {port} open to {server}
+- **WARNING**  
+  
 - **FAIL**  
-  SCCM agent not found, install required  
-  SCCM agent found, Agent not configured with port and/or servername  
-  SCCM agent found, Port {port} not open to {server}
-- **MANUAL**
-- **NA**
+  SCCM agent found, agent not configured with port and/or servername SCCM agent found, port {port} not open to {server} SCCM agent not found, install required
+- **MANUAL**  
+  
+- **NA**  
+  
 
 ***
 ### Applies To
 - All Servers
+
+***
+### Required Functions
+- Check-Port
