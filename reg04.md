@@ -3,11 +3,11 @@ Ensure the Region and Language > keyboard and Languages is set correctly.  Defau
 
 ***
 ### Input Values
-- **DefaultLanguage** - Numerical value of the correct keyboard to use
+- **DefaultLanguage** - Numerical value of the correct keyboard to use  
 
 
 #### Example
-`DefaultLanguage = Numerical value of the correct keyboard to use` 
+  `DefaultLanguage = '00000809'`  
 
 
 ### Input Descriptions
