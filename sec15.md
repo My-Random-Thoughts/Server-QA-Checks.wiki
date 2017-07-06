@@ -3,20 +3,20 @@ Check if Windows firewall is enabled or disabled for each of the three profiles.
 
 ***
 ### Input Values
-- **DomainProfile** - "0|1"
-- **PublicProfile** - "0|1"
-- **StandardProfile** - "0|1"
+- **DomainProfile** - "0|1"  
+- **PublicProfile** - "0|1"  
+- **StandardProfile** - "0|1"  
 
 
 #### Example
-`DomainProfile = "0|1"`  
-`PublicProfile = "0|1"`  
-`StandardProfile = "0|1"`  
+  `DomainProfile = '0'`  
+  `PublicProfile = '0'`  
+  `StandardProfile = '0'`  
 
 
 ### Input Descriptions
-- **0** : Disabled
-- **1** : Enabled
+- **0** : Disabled  
+- **1** : Enabled  
 
 
 ***
