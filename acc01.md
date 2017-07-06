@@ -7,7 +7,7 @@ Check all local users to ensure that no non-standard accounts exist.  Unless the
 
 
 #### Example
-- **IgnoreTheseUsers** = ('Guest', 'ASPNET', '___VMware')  
+  `IgnoreTheseUsers = ('Guest', 'ASPNET', '___VMware')`  
 
 
 ### Input Descriptions
