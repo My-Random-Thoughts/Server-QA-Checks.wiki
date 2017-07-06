@@ -3,19 +3,19 @@ Checks to make sure the specified static routes have been added.  Add routes to 
 
 ***
 ### Input Values
-- **StaticRoute01** - List of IPs for a single static route to check.  Order is: Source, Mask, Gateway|IPv4
-- **StaticRoute02** - List of IPs for a single static route to check.  Order is: Source, Mask, Gateway|IPv4
-- **StaticRoute03** - List of IPs for a single static route to check.  Order is: Source, Mask, Gateway|IPv4
-- **StaticRoute04** - List of IPs for a single static route to check.  Order is: Source, Mask, Gateway|IPv4
-- **StaticRoute05** - List of IPs for a single static route to check.  Order is: Source, Mask, Gateway|IPv4
+- **StaticRoute01** - List of IPs for a single static route to check.  Order is: Source, Mask, Gateway|IPv4  
+- **StaticRoute02** - List of IPs for a single static route to check.  Order is: Source, Mask, Gateway|IPv4  
+- **StaticRoute03** - List of IPs for a single static route to check.  Order is: Source, Mask, Gateway|IPv4  
+- **StaticRoute04** - List of IPs for a single static route to check.  Order is: Source, Mask, Gateway|IPv4  
+- **StaticRoute05** - List of IPs for a single static route to check.  Order is: Source, Mask, Gateway|IPv4  
 
 
 #### Example
-`StaticRoute01 = List of IPs for a single static route to check.  Order is: Source, Mask, Gateway|IPv4`  
-`StaticRoute02 = List of IPs for a single static route to check.  Order is: Source, Mask, Gateway|IPv4`  
-`StaticRoute03 = List of IPs for a single static route to check.  Order is: Source, Mask, Gateway|IPv4`  
-`StaticRoute04 = List of IPs for a single static route to check.  Order is: Source, Mask, Gateway|IPv4`  
-`StaticRoute05 = List of IPs for a single static route to check.  Order is: Source, Mask, Gateway|IPv4`  
+  `StaticRoute01 = ('', '', '')`  
+  `StaticRoute02 = ('', '', '')`  
+  `StaticRoute03 = ('', '', '')`  
+  `StaticRoute04 = ('', '', '')`  
+  `StaticRoute05 = ('', '', '')`  
 
 
 ### Input Descriptions
