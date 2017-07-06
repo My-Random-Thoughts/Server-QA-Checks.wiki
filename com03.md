@@ -6,7 +6,7 @@ Check relevant SCCM agent process is running, and that the correct port is open 
 - **None**
 
 #### Example
-   `None`
+- **None**
 
 ### Input Descriptions
 - None
