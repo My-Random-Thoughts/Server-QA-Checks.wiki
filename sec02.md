@@ -3,13 +3,13 @@ Ensure hashes are set correctly.  Settings taken from https://www.nartac.com/Pro
 
 ***
 ### Input Values
-- **EnabledHashes** - List of hashes that should be enabled
-- **DisabledHashes** - List of hashes that should be disabled
+- **EnabledHashes** - List of hashes that should be enabled  
+- **DisabledHashes** - List of hashes that should be disabled  
 
 
 #### Example
-`EnabledHashes = List of hashes that should be enabled`  
-`DisabledHashes = List of hashes that should be disabled`  
+  `EnabledHashes = ('SHA', 'SHA256', 'SHA384', 'SHA512')`  
+  `DisabledHashes = ('MD5')`  
 
 
 ### Input Descriptions
