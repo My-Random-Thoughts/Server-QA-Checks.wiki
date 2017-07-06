@@ -3,11 +3,11 @@ Checks to see if there are any addional firewall rules, and warns if there are a
 
 ***
 ### Input Values
-- **IgnoreTheseFirewallAppRules** - List of known firewall rules to ignore
+- **IgnoreTheseFirewallAppRules** - List of known firewall rules to ignore  
 
 
 #### Example
-`IgnoreTheseFirewallAppRules = List of known firewall rules to ignore` 
+  `IgnoreTheseFirewallAppRules = ('MSExchange', 'Microsoft', 'McAfee', 'macmnsvc', 'System Center', 'nbwin', 'Java', 'Firefox', 'Chrome')`  
 
 
 ### Input Descriptions
