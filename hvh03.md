@@ -1,22 +1,33 @@
-# hvh-03-vm-location
-Check all VMs are running from a non-system drive
+# c-hvh-03-vm-location (Enabled)
+Check all VMs are running from a non-system drive.
 
 ***
 ### Input Values
+- **None**
+
+#### Example
+   `None`
+
+### Input Descriptions
 - None
 
 ***
 ### Result And Messages
 - **PASS**  
   No virtual machines are using the system drive
-- **WARNING**
+- **WARNING**  
+  
 - **FAIL**  
   One or more virtual machines are using the system drive
-- **MANUAL**
+- **MANUAL**  
+  
 - **NA**  
-  Not a Hyper-V server  
-  No virtual machines exist on this host
+  Not a Hyper-V server No virtual machines exist on this host
 
 ***
 ### Applies To
 - Hyper-V Host Servers
+
+***
+### Required Functions
+- Check-NameSpace
