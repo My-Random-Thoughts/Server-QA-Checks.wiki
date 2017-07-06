@@ -6,7 +6,7 @@ Ensure autorun is disabled.
 - **None**
 
 #### Example
-   `None`
+- **None**
 
 ### Input Descriptions
 - None
