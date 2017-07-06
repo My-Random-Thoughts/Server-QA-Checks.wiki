@@ -3,11 +3,11 @@ Ensure the Region and Language > Location is set correctly.  Default setting is 
 
 ***
 ### Input Values
-- **DefaultLocation** - Regional string name
+- **DefaultLocation** - Regional string name  
 
 
 #### Example
-`DefaultLocation = Regional string name` 
+  `DefaultLocation = 'United Kingdom'`  
 
 
 ### Input Descriptions
