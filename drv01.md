@@ -3,11 +3,11 @@ Check the system drive is a minimum size of 50gb for Windows 2008+ servers (some
 
 ***
 ### Input Values
-- **MinimumSystemDriveSize** - Minimum size of the system drive|Integer
+- **MinimumSystemDriveSize** - Minimum size of the system drive|Integer  
 
 
 #### Example
-`MinimumSystemDriveSize = Minimum size of the system drive|Integer` 
+  `MinimumSystemDriveSize = '49'`  
 
 
 ### Input Descriptions
