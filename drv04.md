@@ -3,11 +3,11 @@ If a CD/DVD drive is present on the server confirm it is configured as "R:".
 
 ***
 ### Input Values
-- **DVDDriveLetter** - Drive letter of the CD/DVD drive
+- **DVDDriveLetter** - Drive letter of the CD/DVD drive  
 
 
 #### Example
-`DVDDriveLetter = Drive letter of the CD/DVD drive` 
+  `DVDDriveLetter = 'R:'`  
 
 
 ### Input Descriptions
