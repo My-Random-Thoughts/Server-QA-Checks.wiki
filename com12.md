@@ -6,7 +6,7 @@ Check that only one server role or feature is installed
 - **None**
 
 #### Example
-   `None`
+- **None**
 
 ### Input Descriptions
 - None
