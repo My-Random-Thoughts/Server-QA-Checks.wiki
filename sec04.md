@@ -3,11 +3,11 @@ Ensure protocols are set correctly.  Settings taken from https://www.nartac.com/
 
 ***
 ### Input Values
-- **DisabledProtocols** - List of protocols that should be disabled
+- **DisabledProtocols** - List of protocols that should be disabled  
 
 
 #### Example
-`DisabledProtocols = List of protocols that should be disabled` 
+  `DisabledProtocols = ('Multi-Protocol Unified Hello', 'PCT 1.0', 'SSL 2.0', 'SSL 3.0', 'TLS 1.0')`  
 
 
 ### Input Descriptions
