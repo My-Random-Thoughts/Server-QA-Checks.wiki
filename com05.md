@@ -3,11 +3,11 @@ Check server is compliant with patch policy (must be patched to latest released 
 
 ***
 ### Input Values
-- **MaximumLastPatchAgeAllowed** - Mamimum number of days that patching is allowed to be out of date|Integer
+- **MaximumLastPatchAgeAllowed** - Mamimum number of days that patching is allowed to be out of date|Integer  
 
 
 #### Example
-`MaximumLastPatchAgeAllowed = Mamimum number of days that patching is allowed to be out of date|Integer` 
+  `MaximumLastPatchAgeAllowed = '35'`  
 
 
 ### Input Descriptions
