@@ -3,15 +3,15 @@ Check BladeLogic monitoring agent is installed, and that the correct port is lis
 
 ***
 ### Input Values
-- **ListeningPort** - Port number that the agent listens on|Integer
-- **CustomerCode** - Customer name found in USERS.LOCAL: ACME_L3AdminW:* rw,map=Administrator
-- **LocalAccount** - Mapped account name found in USERS.LOCAL: ACME_L3AdminW:* rw,map=Administrator
+- **ListeningPort** - Port number that the agent listens on|Integer  
+- **CustomerCode** - Customer name found in USERS.LOCAL: ACME_L3AdminW:* rw,map=Administrator  
+- **LocalAccount** - Mapped account name found in USERS.LOCAL: ACME_L3AdminW:* rw,map=Administrator  
 
 
 #### Example
-`ListeningPort = Port number that the agent listens on|Integer`  
-`CustomerCode = Customer name found in USERS.LOCAL: ACME_L3AdminW:* rw,map=Administrator`  
-`LocalAccount = Mapped account name found in USERS.LOCAL: ACME_L3AdminW:* rw,map=Administrator`  
+  `ListeningPort = '4750'`  
+  `CustomerCode = 'ACME'`  
+  `LocalAccount = 'Administrator'`  
 
 
 ### Input Descriptions
