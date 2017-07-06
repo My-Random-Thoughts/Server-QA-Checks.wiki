@@ -6,7 +6,7 @@ Check for a pending reboot.
 - **None**
 
 #### Example
-   `None`
+- **None**
 
 ### Input Descriptions
 - None
