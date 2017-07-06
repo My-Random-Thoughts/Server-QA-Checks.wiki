@@ -1,26 +1,35 @@
-# com-05-last-patch-date
-Check server is compliant with patch policy (must be patched to latest released patch level for the customer).  Check date of last patch.  Will issue a `WARNING` when outside of the age allows, and a `FAIL` if outside double that value.
+# c-com-05-last-patch-date (Enabled)
+Check server is compliant with patch policy (must be patched to latest released patch level for this customer).  Check date of last patch and return WARNING if not within specified number of days, and FAIL if not within number of days *2.
 
 ***
 ### Input Values
-- **MaximumLastPatchAgeAllowed** - The maximum number of days allowed without a patching
+- **MaximumLastPatchAgeAllowed** - Mamimum number of days that patching is allowed to be out of date|Integer
+
 
 #### Example
-  `MaximumLastPatchAgeAllowed = '35'`
+`MaximumLastPatchAgeAllowed = Mamimum number of days that patching is allowed to be out of date|Integer` 
+
+
+### Input Descriptions
+- None
 
 ***
 ### Result And Messages
 - **PASS**  
   Windows patches applied
 - **WARNING**  
-  Server not patched within the last {number} days  
-  Operating system not supported by check (Windows 2003)
+  Server not patched within the last {num} days Operating system not supported by check
 - **FAIL**  
-  Server not patched within the last {number * 2} days  
-  No last patch date - server has never been updated
-- **MANUAL**
-- **NA**
+  Server not patched within the last {num} days No last patch date - server has never been updated
+- **MANUAL**  
+  
+- **NA**  
+  
 
 ***
 ### Applies To
 - All Servers
+
+***
+### Required Functions
+- None
