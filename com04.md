@@ -3,13 +3,13 @@ Check NetBackup agent is installed and that the correct port is open to the mana
 
 ***
 ### Input Values
-- **ProductName** - Full name of the product to look for
-- **RequiredServerRoles** - List of known software to check if installed
+- **ProductName** - Full name of the product to look for  
+- **RequiredServerRoles** - List of known software to check if installed  
 
 
 #### Example
-`ProductName = Full name of the product to look for`  
-`RequiredServerRoles = List of known software to check if installed`  
+  `ProductName = 'Symantec NetBackup'`  
+  `RequiredServerRoles = ('Exchange', 'SQL')`  
 
 
 ### Input Descriptions
