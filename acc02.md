@@ -7,7 +7,7 @@ Checks to see if the default local "Administrator" and "Guest" accounts have bee
 
 
 #### Example
-- **InvalidAdminNames** = ('Administrator', 'Admin', 'Guest', 'Guest1')  
+  `InvalidAdminNames = ('Administrator', 'Admin', 'Guest', 'Guest1')`  
 
 
 ### Input Descriptions
