@@ -3,11 +3,11 @@ Allows you to checks a specific list of registry keys and values to see if your 
 
 ***
 ### Input Values
-- **Registry1Key** - "LARGE"  
+- **Registry1Key** - "LARGE" - Full path and name of a registry value to check.  "HKEY_LOCAL_MACHINE\" is automatically added.
 - **Registry1Value** - Minimum value or string required for the registry value.  Enter "Report Only" to just show the value.  
-- **Registry2Key** - "LARGE"  
+- **Registry2Key** - "LARGE" - Full path and name of a registry value to check.  "HKEY_LOCAL_MACHINE\" is automatically added.
 - **Registry2Value** - Minimum value or string required for the registry value.  Enter "Report Only" to just show the value.  
-- **Registry3Key** - "LARGE"  
+- **Registry3Key** - "LARGE" - Full path and name of a registry value to check.  "HKEY_LOCAL_MACHINE\" is automatically added.
 - **Registry3Value** - Minimum value or string required for the registry value.  Enter "Report Only" to just show the value.  
 
 
