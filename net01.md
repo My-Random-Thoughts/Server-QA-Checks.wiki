@@ -3,11 +3,11 @@ Check the global IPv6 setting and of status of each NIC.
 
 ***
 ### Input Values
-- **IPv6State** - "Enabled|Disabled"
+- **IPv6State** - "Enabled|Disabled"  
 
 
 #### Example
-`IPv6State = "Enabled|Disabled"` 
+  `IPv6State = 'Disabled'`  
 
 
 ### Input Descriptions
