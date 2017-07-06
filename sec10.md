@@ -6,7 +6,7 @@ Ensure the system is set to restrict anonymous access to named pipes
 - **None**
 
 #### Example
-   `None`
+- **None**
 
 ### Input Descriptions
 - None
