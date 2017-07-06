@@ -3,15 +3,15 @@ Checks the builtin group memberships to make sure specific users or groups are m
 
 ***
 ### Input Values
-- **AllMustExist** - "True|False"
-- **GroupMembers** - List of users or groups that should listed as a member
-- **GroupName** - Local group name to check
+- **AllMustExist** - "True|False"  
+- **GroupMembers** - List of users or groups that should listed as a member  
+- **GroupName** - Local group name to check  
 
 
 #### Example
-`AllMustExist = "True|False"`  
-`GroupMembers = List of users or groups that should listed as a member`  
-`GroupName = Local group name to check`  
+- **AllMustExist** = 'False'  
+- **GroupMembers** = ('')  
+- **GroupName** = ''  
 
 
 ### Input Descriptions
