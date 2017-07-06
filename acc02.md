@@ -1,23 +1,35 @@
-# acc-02-local-account-names
-Checks to see if the local default accounts have been renamed.  The "Administrator" and "Guest" accounts should be.
+# c-acc-02-local-account-names (Enabled)
+Checks to see if the default local "Administrator" and "Guest" accounts have been renamed.
 
 ***
 ### Input Values
-- **InvalidAdminNames** - List of names that the accounts should not be renamed to
+- **InvalidAdminNames** - List of names that should not be used
+
 
 #### Example
-  `InvalidAdminNames = ('admin', 'guest1', '...')`
+`InvalidAdminNames = List of names that should not be used` 
+
+
+### Input Descriptions
+- None
 
 ***
 ### Result And Messages
 - **PASS**  
   All local accounts have been renamed
-- **WARNING**
+- **WARNING**  
+  
 - **FAIL**  
   A local account was found that needs to be renamed
-- **MANUAL**
-- **NA**
+- **MANUAL**  
+  
+- **NA**  
+  
 
 ***
 ### Applies To
 - All Servers
+
+***
+### Required Functions
+- None
