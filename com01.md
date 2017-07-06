@@ -3,15 +3,15 @@ Check that McAfee anti-virus is installed and virus definitions are up to date.
 
 ***
 ### Input Values
-- **MaximumDATAgeAllowed** - Maximum number of days that DATs are allowed to be out of date|Integer
-- **ProductName** - Full name of the McAfee product
-- **ProductVersion** - Current version of the product that you are using|Decimal
+- **MaximumDATAgeAllowed** - Maximum number of days that DATs are allowed to be out of date|Integer  
+- **ProductName** - Full name of the McAfee product  
+- **ProductVersion** - Current version of the product that you are using|Decimal  
 
 
 #### Example
-`MaximumDATAgeAllowed = Maximum number of days that DATs are allowed to be out of date|Integer`  
-`ProductName = Full name of the McAfee product`  
-`ProductVersion = Current version of the product that you are using|Decimal`  
+  `MaximumDATAgeAllowed = '7'`  
+  `ProductName = 'McAfee VirusScan Enterprise'`  
+  `ProductVersion = '8.8'`  
 
 
 ### Input Descriptions
