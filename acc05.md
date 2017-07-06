@@ -7,7 +7,7 @@ Checks all services to ensure no user accounts are assigned.  If specific applic
 
 
 #### Example
-- **IgnoreTheseUsers** = ('NT AUTHORITY\\NetworkService', 'NT AUTHORITY\\LocalService', 'LocalSystem')  
+  `IgnoreTheseUsers = ('NT AUTHORITY\\NetworkService', 'NT AUTHORITY\\LocalService', 'LocalSystem')`  
 
 
 ### Input Descriptions
