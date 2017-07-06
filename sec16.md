@@ -3,11 +3,11 @@ Returns a list of ports that are open, excluding anything lower than 1024 and wi
 
 ***
 ### Input Values
-- **IgnoreThesePorts** - List of port numbers to ignore|Integer
+- **IgnoreThesePorts** - List of port numbers to ignore|Integer  
 
 
 #### Example
-`IgnoreThesePorts = List of port numbers to ignore|Integer` 
+  `IgnoreThesePorts = ('5985', '5986', '8192')`  
 
 
 ### Input Descriptions
