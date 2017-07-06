@@ -1,24 +1,35 @@
-# drv-04-cd-dvd-drive
-If a CD/DVD drive is present on the server, confirm it is configured correctly.  If more than one CD/DVD drive exist, one of them must meet this criteria.
+# c-drv-04-cd-dvd-drive (Enabled)
+If a CD/DVD drive is present on the server confirm it is configured as "R:".
 
 ***
 ### Input Values
-- **DVDDriveLetter** - Drive letter the CD/DVD drive must be set to (default: R:)
+- **DVDDriveLetter** - Drive letter of the CD/DVD drive
+
 
 #### Example
-  `DVDDriveLetter = 'R:'`
+`DVDDriveLetter = Drive letter of the CD/DVD drive` 
+
+
+### Input Descriptions
+- None
 
 ***
 ### Result And Messages
 - **PASS**  
   CD/DVD drive set correctly
-- **WARNING**
+- **WARNING**  
+  
 - **FAIL**  
   CD/DVD drive found, but not configured as {letter}
-- **MANUAL**
+- **MANUAL**  
+  
 - **NA**  
   No CD/DVD drives found
 
 ***
 ### Applies To
 - All Servers
+
+***
+### Required Functions
+- None
