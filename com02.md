@@ -3,11 +3,11 @@ Check relevant monitoring tool agent is installed and that the correct port is o
 
 ***
 ### Input Values
-- **ProductNames** - List of SCOM agent product names to search for
+- **ProductNames** - List of SCOM agent product names to search for  
 
 
 #### Example
-`ProductNames = List of SCOM agent product names to search for` 
+  `ProductNames = ('Microsoft Monitoring Agent', 'System Center Operations Manager', 'Operations Manager Agent')`  
 
 
 ### Input Descriptions
