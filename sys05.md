@@ -3,23 +3,23 @@ Check System Event Log and ensure no errors are present in the last x days.  If 
 
 ***
 ### Input Values
-- **EventLogMaxSize** - Maximum size in MB of this event log (default is 16)
-- **EventLogRetentionType** - "Overwrite|Archive|Manual"
-- **GetLatestEntriesAge** - Return all entries for this number of days|Integer
-- **GetLatestEntriesCount** - Return this number of entries|Integer
+- **EventLogMaxSize** - Maximum size in MB of this event log (default is 16)  
+- **EventLogRetentionType** - "Overwrite|Archive|Manual"  
+- **GetLatestEntriesAge** - Return all entries for this number of days|Integer  
+- **GetLatestEntriesCount** - Return this number of entries|Integer  
 
 
 #### Example
-`EventLogMaxSize = Maximum size in MB of this event log (default is 16)`  
-`EventLogRetentionType = "Overwrite|Archive|Manual"`  
-`GetLatestEntriesAge = Return all entries for this number of days|Integer`  
-`GetLatestEntriesCount = Return this number of entries|Integer`  
+  `EventLogMaxSize = '16'`  
+  `EventLogRetentionType = 'Overwrite'`  
+  `GetLatestEntriesAge = '14'`  
+  `GetLatestEntriesCount = '15'`  
 
 
 ### Input Descriptions
-- **Overwrite** : Overwrite as needed (oldest first)
-- **Archive** : Archive log when full
-- **Manual** : Do not overwrite (clear manually)
+- **Overwrite** : Overwrite as needed (oldest first)  
+- **Archive** : Archive log when full  
+- **Manual** : Do not overwrite (clear manually)  
 
 
 ***
