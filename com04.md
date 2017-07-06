@@ -8,8 +8,8 @@ Check NetBackup agent is installed and that the correct port is open to the mana
 
 
 #### Example
-`ProductName = Full name of the product to look for` 
-`RequiredServerRoles = List of known software to check if installed` 
+`ProductName = Full name of the product to look for`  
+`RequiredServerRoles = List of known software to check if installed`  
 
 
 ### Input Descriptions
