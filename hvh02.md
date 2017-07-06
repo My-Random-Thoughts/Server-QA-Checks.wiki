@@ -3,11 +3,11 @@ Check Hyper-V is the only one installed.  See this list for IDs: https://msdn.mi
 
 ***
 ### Input Values
-- **IgnoreTheseRoleIDs** - List of IDs that can be ignored|Integer
+- **IgnoreTheseRoleIDs** - List of IDs that can be ignored|Integer  
 
 
 #### Example
-`IgnoreTheseRoleIDs = List of IDs that can be ignored|Integer` 
+  `IgnoreTheseRoleIDs = ('20', '33', '67', '340', '417', '466', '477', '481', '487')`  
 
 
 ### Input Descriptions
