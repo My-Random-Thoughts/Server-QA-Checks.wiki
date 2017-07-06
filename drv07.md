@@ -3,11 +3,11 @@ Check local disk array management agent is installed on the server.  This only c
 
 ***
 ### Input Values
-- **ProductNames** - List of sofware to check if installed
+- **ProductNames** - List of sofware to check if installed  
 
 
 #### Example
-`ProductNames = List of sofware to check if installed` 
+  `ProductNames = ('HP Array Configuration Utility', 'Dell OpenManage Server Administrator', 'Broadcom Drivers And Management Applications')`  
 
 
 ### Input Descriptions
