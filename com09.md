@@ -10,10 +10,10 @@ Check that Trend anti-virus is installed and virus definitions are up to date.
 
 
 #### Example
-`MaximumDATAgeAllowed = Maximum number of days that DATs are allowed to be out of date|Integer` 
-`ProductName = Full name of the Trend product` 
-`ProductVersion = Current version of the product that you are using|Decimal` 
-`DATPathLocation = Full path location of the DAT location|File` 
+`MaximumDATAgeAllowed = Maximum number of days that DATs are allowed to be out of date|Integer`  
+`ProductName = Full name of the Trend product`  
+`ProductVersion = Current version of the product that you are using|Decimal`  
+`DATPathLocation = Full path location of the DAT location|File`  
 
 
 ### Input Descriptions
