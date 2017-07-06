@@ -9,9 +9,9 @@ Checks that all DNS servers are configured, and if required, in the right order.
 
 
 #### Example
-`DNSServers = List of DNS IP addresses that you want to check|IPv4` 
-`OrderSpecific = "True|False"` 
-`AllMustExist = "True|False"` 
+`DNSServers = List of DNS IP addresses that you want to check|IPv4`  
+`OrderSpecific = "True|False"`  
+`AllMustExist = "True|False"`  
 
 
 ### Input Descriptions
