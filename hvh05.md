@@ -3,11 +3,11 @@ Check the network adapter jumbo frame setting.  Should be set to 9000 or more.
 
 ***
 ### Input Values
-- **IgnoreTheseAdapters** - List of adapters to ignore this setting for
+- **IgnoreTheseAdapters** - List of adapters to ignore this setting for  
 
 
 #### Example
-`IgnoreTheseAdapters = List of adapters to ignore this setting for` 
+  `IgnoreTheseAdapters = ('')`  
 
 
 ### Input Descriptions
