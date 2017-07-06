@@ -3,11 +3,11 @@ Check that a management network adapter exists.  This must always be present on 
 
 ***
 ### Input Values
-- **ManagementAdapterNames** - List of names or partial names of Management network adapters
+- **ManagementAdapterNames** - List of names or partial names of Management network adapters  
 
 
 #### Example
-`ManagementAdapterNames = List of names or partial names of Management network adapters` 
+  `ManagementAdapterNames = ('Management', 'MGMT', 'MGT')`  
 
 
 ### Input Descriptions
