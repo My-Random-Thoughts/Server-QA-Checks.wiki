@@ -3,11 +3,11 @@ Check services and ensure all listed services are set to disabled and are stoppe
 
 ***
 ### Input Values
-- **CheckTheseServices** - List of known serivces that should be in a disabled state
+- **CheckTheseServices** - List of known serivces that should be in a disabled state  
 
 
 #### Example
-`CheckTheseServices = List of known serivces that should be in a disabled state` 
+  `CheckTheseServices = ('')`  
 
 
 ### Input Descriptions
