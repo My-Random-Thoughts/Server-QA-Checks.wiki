@@ -8,7 +8,7 @@ Check binding order is set correctly for "Production" as the primary network ada
 
 
 #### Example
-`ManagementAdapterNames = List of names or partial names of Management network adapters` 
+`ManagementAdapterNames = List of names or partial names of Management network adapters`  
 `ProductionAdapterNames = List of names or partial names of Production network adapters` 
 
 
