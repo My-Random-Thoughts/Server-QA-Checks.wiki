@@ -1,4 +1,4 @@
-These checks are for VMware ESX(i) Guest servers.
+These checks are for VMware ESXi guest servers.  Some checks double up and can be used with Microsoft Hyper-V guests.
 
 - [[vmw-01-tools-version|vmw01]]
 - [[vmw-02-time-sync|vmw02]]
