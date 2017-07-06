@@ -3,11 +3,11 @@ Check network interfaces for known teaming names, manually check they are config
 
 ***
 ### Input Values
-- **NetworkTeamNames** - List of network teaming adapters
+- **NetworkTeamNames** - List of network teaming adapters  
 
 
 #### Example
-`NetworkTeamNames = List of network teaming adapters` 
+  `NetworkTeamNames = ('HP Network Teaming', 'BASP Virtual Adapter')`  
 
 
 ### Input Descriptions
