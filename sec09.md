@@ -3,20 +3,20 @@ Ensure the system is set to request administrative credentials before granting a
 
 ***
 ### Input Values
-- **ElevatePromptForAdminCredentials** - "0,1,2,3,4,5"
+- **ElevatePromptForAdminCredentials** - "0,1,2,3,4,5"  
 
 
 #### Example
-`ElevatePromptForAdminCredentials = "0,1,2,3,4,5"` 
+  `ElevatePromptForAdminCredentials = ('1', '3')`  
 
 
 ### Input Descriptions
-- **0** : Elevate without prompting
-- **1** : Prompt for credentials on the secure desktop
-- **2** : Prompt for consent on the secure desktop
-- **3** : Prompt for credentials
-- **4** : Prompt for consent
-- **5** : Prompt for consent for non-Windows binaries
+- **0** : Elevate without prompting  
+- **1** : Prompt for credentials on the secure desktop  
+- **2** : Prompt for consent on the secure desktop  
+- **3** : Prompt for credentials  
+- **4** : Prompt for consent  
+- **5** : Prompt for consent for non-Windows binaries  
 
 
 ***
