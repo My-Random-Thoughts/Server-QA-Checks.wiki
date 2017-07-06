@@ -3,11 +3,11 @@ Check services and ensure all services set to start automatically are running (N
 
 ***
 ### Input Values
-- **IgnoreTheseServices** - List of known services that can ignored when set to automatic and not started
+- **IgnoreTheseServices** - List of known services that can ignored when set to automatic and not started  
 
 
 #### Example
-`IgnoreTheseServices = List of known services that can ignored when set to automatic and not started` 
+  `IgnoreTheseServices = ('NetBackup Bare Metal Restore Boot Server', 'NetBackup SAN Client Fibre Transport Service', 'Microsoft .NET Framework NGEN', 'Software Protection', 'Volume Shadow Copy')`  
 
 
 ### Input Descriptions
