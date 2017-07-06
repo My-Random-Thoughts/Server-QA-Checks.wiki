@@ -3,11 +3,11 @@ Check that the server timezone is correct.  Default setting is "(GMT) Greenwich 
 
 ***
 ### Input Values
-- **TimeZoneNames** - List of time zone strings to check against.  Different OS versions use different strings.
+- **TimeZoneNames** - List of time zone strings to check against.  Different OS versions use different strings.  
 
 
 #### Example
-`TimeZoneNames = List of time zone strings to check against.  Different OS versions use different strings.` 
+  `TimeZoneNames = ('(UTC) Dublin, Edinburgh, Lisbon, London', '(GMT) Greenwich Mean Time : Dublin, Edinburgh, Lisbon, London', '(UTC+00:00) Dublin, Edinburgh, Lisbon, London')`  
 
 
 ### Input Descriptions
