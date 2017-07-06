@@ -6,7 +6,7 @@ Check that a WSUS server has been specified and that the correct port is open to
 - **None**
 
 #### Example
-   `None`
+- **None**
 
 ### Input Descriptions
 - None
