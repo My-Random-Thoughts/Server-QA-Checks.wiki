@@ -6,7 +6,7 @@ Check network interfaces are labelled so their purpose is easily identifiable.  
 - **None**
 
 #### Example
-   `None`
+- **None**
 
 ### Input Descriptions
 - None
