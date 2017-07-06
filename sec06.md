@@ -6,7 +6,7 @@ Ensure the system is set to reject attempts to enumerate accounts in the SAM by 
 - **None**
 
 #### Example
-   `None`
+- **None**
 
 ### Input Descriptions
 - None
