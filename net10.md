@@ -6,7 +6,7 @@ Check network interfaces have their power management switch disabled.
 - **None**
 
 #### Example
-   `None`
+- **None**
 
 ### Input Descriptions
 - None
