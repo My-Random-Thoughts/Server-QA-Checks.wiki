@@ -3,15 +3,15 @@ Check a custom event log and ensure no errors are present in the last x days.  I
 
 ***
 ### Input Values
-- **EventLogName** - List of names of the event logs to search. Examples include: Directory Service, DNS Server, Windows PowerShell.
-- **GetLatestEntriesAge** - Return all entries for this number of days|Integer
-- **GetLatestEntriesCount** - Return this number of entries|Integer
+- **EventLogName** - List of names of the event logs to search. Examples include: Directory Service, DNS Server, Windows PowerShell.  
+- **GetLatestEntriesAge** - Return all entries for this number of days|Integer  
+- **GetLatestEntriesCount** - Return this number of entries|Integer  
 
 
 #### Example
-`EventLogName = List of names of the event logs to search. Examples include: Directory Service, DNS Server, Windows PowerShell.`  
-`GetLatestEntriesAge = Return all entries for this number of days|Integer`  
-`GetLatestEntriesCount = Return this number of entries|Integer`  
+  `EventLogName = ('')`  
+  `GetLatestEntriesAge = '14'`  
+  `GetLatestEntriesCount = '15'`  
 
 
 ### Input Descriptions
