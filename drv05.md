@@ -3,11 +3,11 @@ Check shared folders to ensure no additional shares are present.  Shared folders
 
 ***
 ### Input Values
-- **IgnoreTheseShares** - List of share names that can be ignored
+- **IgnoreTheseShares** - List of share names that can be ignored  
 
 
 #### Example
-`IgnoreTheseShares = List of share names that can be ignored` 
+  `IgnoreTheseShares = ('NETLOGON', 'SYSVOL', 'CertEnroll')`  
 
 
 ### Input Descriptions
