@@ -6,7 +6,7 @@ Ensure all drives are formatted as NTFS.
 - **None**
 
 #### Example
-   `None`
+- **None**
 
 ### Input Descriptions
 - None
