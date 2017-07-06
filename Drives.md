@@ -9,4 +9,3 @@ These checks are drive related
 - [[drv-07-disk-management-agent|drv07]]
 - [[drv-08-drive-ntfs-format|drv08]]
 - [[drv-09-partition-type|drv09]]
-- [[drv-10-attached-images|drv10]]
