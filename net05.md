@@ -6,7 +6,7 @@ Check the network adapter speed and duplex settings.  Should be set to "Full Dup
 - **None**
 
 #### Example
-   `None`
+- **None**
 
 ### Input Descriptions
 - None
