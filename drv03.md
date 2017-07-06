@@ -3,13 +3,13 @@ Check the page file is located on the system drive and is a fixed size.  The def
 
 ***
 ### Input Values
-- **FixedPageFileSize** - Fixed size in MB of the page file|Integer
-- **PageFileLocation** - Drive location of the page file
+- **FixedPageFileSize** - Fixed size in MB of the page file|Integer  
+- **PageFileLocation** - Drive location of the page file  
 
 
 #### Example
-`FixedPageFileSize = Fixed size in MB of the page file|Integer`  
-`PageFileLocation = Drive location of the page file`  
+  `FixedPageFileSize = '4096'`  
+  `PageFileLocation = 'C:\'`  
 
 
 ### Input Descriptions
