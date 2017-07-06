@@ -3,11 +3,11 @@ Check that File And Print Services has been disabled on all adapters, except for
 
 ***
 ### Input Values
-- **IgnoreTheseAdapters** - List of names or partial names of network adapters to ignore
+- **IgnoreTheseAdapters** - List of names or partial names of network adapters to ignore  
 
 
 #### Example
-`IgnoreTheseAdapters = List of names or partial names of network adapters to ignore` 
+  `IgnoreTheseAdapters = ('Production', 'PROD', 'PRD')`  
 
 
 ### Input Descriptions
