@@ -3,11 +3,11 @@ Checks Device Manager to ensure there are no unknown devices, conflicts or error
 
 ***
 ### Input Values
-- **IgnoreTheseDeviceNames** - List of known devices that can be ignored
+- **IgnoreTheseDeviceNames** - List of known devices that can be ignored  
 
 
 #### Example
-`IgnoreTheseDeviceNames = List of known devices that can be ignored` 
+  `IgnoreTheseDeviceNames = ('')`  
 
 
 ### Input Descriptions
