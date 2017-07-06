@@ -3,11 +3,11 @@ Ensure all drives types are set to BASIC and with a partition style of MBR.
 
 ***
 ### Input Values
-- **IgnoreOffline** - "True|False"
+- **IgnoreOffline** - "True|False"  
 
 
 #### Example
-`IgnoreOffline = "True|False"` 
+  `IgnoreOffline = 'True'`  
 
 
 ### Input Descriptions
