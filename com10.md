@@ -8,8 +8,8 @@ Check to see if a list of software title are installed.
 
 
 #### Example
-`ProductName = List of product names to check for.  Name should be the string found in install programs list (Add/Remove Programs / Programs And Features).` 
-`AllMustExist = "True|False"` 
+`ProductName = List of product names to check for.  Name should be the string found in install programs list (Add/Remove Programs / Programs And Features).`  
+`AllMustExist = "True|False"`  
 
 
 ### Input Descriptions
