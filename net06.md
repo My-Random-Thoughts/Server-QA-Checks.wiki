@@ -3,11 +3,11 @@ Check local network management agent is installed on the server.  This only chec
 
 ***
 ### Input Values
-- **ProductNames** - List of software to check if installed
+- **ProductNames** - List of software to check if installed  
 
 
 #### Example
-`ProductNames = List of software to check if installed` 
+  `ProductNames = ('HP Network Config Utility', 'Broadcom Advanced Control Suite', 'Broadcom Drivers and Management Applications')`  
 
 
 ### Input Descriptions
