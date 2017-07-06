@@ -3,11 +3,11 @@ Check to see if any printers exist on the server. If printers exist, ensure the 
 
 ***
 ### Input Values
-- **IgnoreThesePrinterNames** - List of known printer names to ignore
+- **IgnoreThesePrinterNames** - List of known printer names to ignore  
 
 
 #### Example
-`IgnoreThesePrinterNames = List of known printer names to ignore` 
+  `IgnoreThesePrinterNames = ('Send To OneNote', 'PDFCreator', 'Microsoft XPS Document Writer', 'Fax', 'WebEx Document Loader', 'Microsoft Print To PDF')`  
 
 
 ### Input Descriptions
