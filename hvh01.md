@@ -6,7 +6,7 @@ Check Hyper-V is installed on Windows Server Core.
 - **None**
 
 #### Example
-   `None`
+- **None**
 
 ### Input Descriptions
 - None
