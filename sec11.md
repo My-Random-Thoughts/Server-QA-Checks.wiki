@@ -6,7 +6,7 @@ Checks to see if the default webpage is present in IIS, it should be removed.
 - **None**
 
 #### Example
-   `None`
+- **None**
 
 ### Input Descriptions
 - None
