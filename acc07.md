@@ -9,9 +9,9 @@ Checks the builtin group memberships to make sure specific users or groups are m
 
 
 #### Example
-- **AllMustExist** = 'False'  
-- **GroupMembers** = ('Domain Admins')  
-- **GroupName** = 'Remote Desktop Users'  
+  `AllMustExist = 'False'`  
+  `GroupMembers = ('Domain Admins')`  
+  `GroupName = 'Remote Desktop Users'`  
 
 
 ### Input Descriptions
