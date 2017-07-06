@@ -15,3 +15,5 @@ These checks are all security related
 - [[sec-13-rsa-authentication|sec13]]
 - [[sec-14-firewall-rules|sec14]]
 - [[sec-15-firewall-state|sec15]]
+- [[sec-16-open-ports|sec16]]
+- [[sec-17-smb1-disabled|sec17]]
