@@ -6,7 +6,7 @@ Ensure SMB signing is turned on.
 - **None**
 
 #### Example
-   `None`
+- **None**
 
 ### Input Descriptions
 - None
