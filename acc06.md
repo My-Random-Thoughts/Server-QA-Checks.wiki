@@ -6,7 +6,7 @@ Checks to make sure that the guest user account has been disabled.  The guest ac
 - **None**
 
 #### Example
-   `None`
+- **None**
 
 ### Input Descriptions
 - None
