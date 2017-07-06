@@ -10,3 +10,7 @@ These checks are network related
 - [[net-08-management-adapter|net08]]
 - [[net-09-static-routes|net09]]
 - [[net-10-power-management|net10]]
+- [[net-11-dns-settings|net11]]
+- [[net-12-fileprint-services|net12]]
+- [[net-13-netbios-setting|net13]]
+
