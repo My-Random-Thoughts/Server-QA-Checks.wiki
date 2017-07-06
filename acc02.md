@@ -3,11 +3,11 @@ Checks to see if the default local "Administrator" and "Guest" accounts have bee
 
 ***
 ### Input Values
-- **InvalidAdminNames** - List of names that should not be used
+- **InvalidAdminNames** - List of names that should not be used  
 
 
 #### Example
-`InvalidAdminNames = List of names that should not be used` 
+- **InvalidAdminNames** = ('Administrator', 'Admin', 'Guest', 'Guest1')  
 
 
 ### Input Descriptions
