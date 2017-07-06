@@ -3,11 +3,11 @@ Check all local users to ensure that no non-standard accounts exist.  Unless the
 
 ***
 ### Input Values
-- **IgnoreTheseUsers** - List of know user or groups accounts to ignore
+- **IgnoreTheseUsers** - List of know user or groups accounts to ignore  
 
 
 #### Example
-`IgnoreTheseUsers = List of know user or groups accounts to ignore` 
+- **IgnoreTheseUsers** = ('Guest', 'ASPNET', '___VMware')  
 
 
 ### Input Descriptions
