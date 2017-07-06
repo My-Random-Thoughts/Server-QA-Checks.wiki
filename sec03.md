@@ -3,11 +3,11 @@ Ensure key exchange algorithms are set correctly.  Settings taken from https://w
 
 ***
 ### Input Values
-- **KeyExchangeAlgorithms** - List of Key Exchange Algorithms that should be used
+- **KeyExchangeAlgorithms** - List of Key Exchange Algorithms that should be used  
 
 
 #### Example
-`KeyExchangeAlgorithms = List of Key Exchange Algorithms that should be used` 
+  `KeyExchangeAlgorithms = ('Diffie-Hellman', 'ECDH', 'PKCS')`  
 
 
 ### Input Descriptions
