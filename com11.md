@@ -3,13 +3,13 @@ Check that a specific list of services exist on the target server.  The friendly
 
 ***
 ### Input Values
-- **SerivcesToCheck** - List of services to check.  Enter the display name of the service.
-- **AllMustExist** - "True|False"
+- **SerivcesToCheck** - List of services to check.  Enter the display name of the service.  
+- **AllMustExist** - "True|False"  
 
 
 #### Example
-`SerivcesToCheck = List of services to check.  Enter the display name of the service.`  
-`AllMustExist = "True|False"`  
+  `SerivcesToCheck = ('')`  
+  `AllMustExist = 'True'`  
 
 
 ### Input Descriptions
