@@ -3,11 +3,11 @@ If server is Domain Controller or a Terminal Server ensure RSA authentication ma
 
 ***
 ### Input Values
-- **ProductNames** - List of product names to search for
+- **ProductNames** - List of product names to search for  
 
 
 #### Example
-`ProductNames = List of product names to search for` 
+  `ProductNames = ('RSA Authentication Manager', 'RSA Authentication Agent')`  
 
 
 ### Input Descriptions
