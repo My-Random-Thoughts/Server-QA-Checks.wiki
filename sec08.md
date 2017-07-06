@@ -6,7 +6,7 @@ Check system is not caching domain credentials.
 - **None**
 
 #### Example
-   `None`
+- **None**
 
 ### Input Descriptions
 - None
