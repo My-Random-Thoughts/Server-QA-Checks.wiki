@@ -1,7 +1,4 @@
-The QA checks will work against just one server (local or remote) or against lots of servers.
-
-# Mutli-Server Options
-There are several different ways you can run against multiple servers.  It all comes down to how many you want to scan.
+The QA checks will work against just one server (local or remote) or against lots of servers.  There are several different ways you can run against multiple servers.  It all comes down to how many you want to scan.
 
 ## Manually typed
 If you only have a few servers to scan, you can add their names to the end of the command line as shown below.
