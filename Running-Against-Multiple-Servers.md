@@ -1,4 +1,3 @@
-# Introduction
 The QA checks will work against just one server (local or remote) or against lots of servers.
 
 # Mutli-Server Options
