@@ -1,7 +1,7 @@
 #### Helpful Links
 - **[[Home|]]**  
 - [[Getting Started|Getting-Started-In-Your-Environment]]
-- [[Running Against Multiple Servers|Running-Against-Multiple-Servers]]
+- [[Multiple Servers|Running-Against-Multiple-Servers]]
 - [[GUI Configuration Tool|QA Settings Configuration Tool]]
 - [[Restore Settings File|]]
 
