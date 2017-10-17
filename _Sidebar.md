@@ -5,7 +5,7 @@
 - [[GUI Configuration Tool|QA Settings Configuration Tool]]
 - [[Restore Settings File|]]
 
-#### [[Sections|Check Sections]]
+#### [[Check Sections|Sections]]
 - [[Accounts|]]
 - [[Compliance|]]
 - [[Drives|]]
