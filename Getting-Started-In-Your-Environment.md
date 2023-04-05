@@ -26,7 +26,7 @@ The QA Settings Configuration Tool is a GUI tool that helps to create and custom
 ### Starting The Tool
 8.  From a PowerShell window, run `.\QA-Settings-Configurator.ps1`.  After a few seconds the following window will appear...
 
-![Tool-1](https://myrandomthoughts.co.uk/wp-content/uploads/2017/02/wizard-1-300x263.png)
+![Tool-1](https://github.com/My-Random-Thoughts/Server-QA-Checks/blob/master/_images/wizard-1-300x263.png)
 
 9.  Read the text and click the `Set Check Location` button,
 
@@ -42,7 +42,7 @@ Note: The tool is only in English at the moment, but the QA scripts will be lang
 ### Select Required Checks
 There are about 100 checks to choose from, most of which are enabled by default.  The next page of the tool allows you to enable or disable every check.  You can enable or disable checks at any time, so there is no pressure to get it right the first time.
 
-![Tool-2](https://myrandomthoughts.co.uk/wp-content/uploads/2017/02/wizard-2-300x263.png)
+![Tool-2](https://github.com/My-Random-Thoughts/Server-QA-Checks/blob/master/_images/wizard-2-300x263.png)
 
 14. Using your HTML report from above, carefully choose which checks you believe are not relevant to your environment and remove the tick mark from them,
 
@@ -51,7 +51,7 @@ There are about 100 checks to choose from, most of which are enabled by default.
 ### Setting Values
 This next tab is a little more complicated.  It allows you to set your correct values for each of the selected checks.
 
-![Tool-3](https://myrandomthoughts.co.uk/wp-content/uploads/2017/02/wizard-3-300x263.png)
+![Tool-3](https://github.com/My-Random-Thoughts/Server-QA-Checks/blob/master/_images/wizard-3-300x263.png)
 
 Taking each section at a time and using your HTML report, change the current default values to ones that match your environment.  Using the accounts example from above, your HTML report may have failed the first check (**ACC-01**) saying that one or more extra accounts exist.  If you know that all of these accounts are acceptable for your environment and can be ignored for future checks, follow the steps below for that check..
 
@@ -72,7 +72,7 @@ Repeat the above steps for all the remaining checks setting your values as requi
 ### Completing Checks
 Now that you have completed all the changes required, the last page is shown
 
-![Tool-4](https://myrandomthoughts.co.uk/wp-content/uploads/2017/02/wizard-4-300x263.png)
+![Tool-4](https://github.com/My-Random-Thoughts/Server-QA-Checks/blob/master/_images/wizard-4-300x263.png)
 
 21. Enter a short 10-character name for this configuration.  It should be meaningful to you and could represent your company name (AMCE) or environment (DEV, TEST, LIVE),
 
